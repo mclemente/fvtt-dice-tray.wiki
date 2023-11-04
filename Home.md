@@ -6,6 +6,9 @@ Clicking the `+ Create Dice` button will open a new dialog:
 
 ![image](https://github.com/mclemente/fvtt-dice-tray/assets/5288872/db4f3b35-c464-4d16-949b-806abc6344f3)
 
+### Important Info
+Formulas are exclusive between the buttons, creating two buttons with the same formula will lead to one overwriting the other upon editing one of them.
+
 ### Properties
 #### Formula
 The actual dice's formula. For example: `d3`.
@@ -41,3 +44,9 @@ Use case: Dice Formula that aren't as clear to users. For example, Foundry's Fat
 The color used for the button. Default is #ffffff (white).
 
 Use case: [Star Wars FFG's dice](https://github.com/mclemente/fvtt-dice-tray/assets/5288872/e8c1e1b1-2fa5-4075-926d-c9693bf22ac5)
+
+## Editing Dice
+To edit a button, just click it and the Dice Creator will load up with the button's data.
+
+## Deleting Dice
+To delete a button, just right-click it and it will be gone.
