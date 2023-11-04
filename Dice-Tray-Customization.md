@@ -1,6 +1,6 @@
 ![image](https://github.com/mclemente/fvtt-dice-tray/assets/5288872/b51e1de8-40cc-460b-a164-2d82dae5ee6c)
 
-## Important Info
+# Important Info
 - Formulas are exclusive between the buttons, creating two buttons with the same formula will lead to one overwriting the other upon editing one of them.
 - You need to click on Save Changes, just adding, editing or deleting a dice, or clicking the Reset Defaults button won't apply the changes.
 - Dice Buttons currently don't support modifiers (e.g. `d4+1`, `d6-1`, etc).
