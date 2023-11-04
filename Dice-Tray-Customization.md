@@ -43,7 +43,7 @@ Use case: Dice Formula that aren't as clear to users. For example, Foundry's Fat
 
 The color used for the button. Default is #ffffff (white).
 
-Use case: [Star Wars FFG's dice](https://github.com/mclemente/fvtt-dice-tray/assets/5288872/e8c1e1b1-2fa5-4075-926d-c9693bf22ac5)
+Use case: any game where dice shapes are repeated, such as the [Star Wars FFG system's dice](https://github.com/mclemente/fvtt-dice-tray/assets/5288872/e8c1e1b1-2fa5-4075-926d-c9693bf22ac5).
 
 # Editing Dice
 To edit a button, just click it and the Dice Creator will load up with the button's data.
