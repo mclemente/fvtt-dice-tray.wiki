@@ -1,3 +1,7 @@
+This article is intended for general users who want to customize their world's dice tray.
+
+You access the menu below by going into the module's settings.
+
 ![image](https://github.com/mclemente/fvtt-dice-tray/assets/5288872/b51e1de8-40cc-460b-a164-2d82dae5ee6c)
 
 # Important Info
