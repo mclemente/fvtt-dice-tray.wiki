@@ -49,3 +49,6 @@ A tooltip that is shown when hovering the mouse over the button, for dice with n
 The color used for the button, especially useful on games with repeated dice shapes. Default is #ffffff (white).
 
 ![image](https://github.com/mclemente/fvtt-dice-tray/assets/5288872/e8c1e1b1-2fa5-4075-926d-c9693bf22ac5)
+
+### Alternative Display
+This is an alternative mode to display images in case they don't load normally.
