@@ -4,9 +4,11 @@ You can customize the tray by going into the Dice Row Configuration, located on 
 
 <img width="464" height="607" alt="image" src="https://github.com/user-attachments/assets/b0480a6f-44e1-426a-be81-8cabadaa1e70" />
 
-Compact Mode keeps the tray's contents within a single row, while the normal mode separates the dice from the rest and also supports additional dice rows. The suggested maximum number of dice per row is 7.
+**Compact Mode** keeps the tray's contents within a single row, while the normal mode separates the dice from the rest and also supports additional dice rows.
 
-The Preview is how the tray will look like once you save, and the Dice Pool is the list of all the available dice that aren't on the tray yet.
+**Preview** displays a preview of the tray once you save.
+
+**Dice Pool** is the list of all the available dice that aren't on the tray yet.
 
 You can edit a die by clicking it, while right-click removes it from the Preview or delete it from the module's settings.
 
@@ -48,7 +50,6 @@ The label of the button if no image is provided. If no image and no label is pro
 
 ### Tooltip
 A tooltip that is shown when hovering the mouse over the button, for dice with not-so-obvious formulas (e.g. Fate Dice's `4df`). If none is set, the Formula will be shown instead.
-
 
 ![image](https://github.com/mclemente/fvtt-dice-tray/assets/5288872/d9bc6635-cc74-4055-9315-076ff276a6b5)
 
