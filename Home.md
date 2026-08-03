@@ -1,23 +1,22 @@
 # Customizing Dice Tray
-This article is intended for general users who want to customize their world's dice tray.
 
-You can access the menu below by going into the module's settings.
+You can customize the tray by going into the Dice Row Configuration, located on the module's settings.
 
-![image](https://github.com/mclemente/fvtt-dice-tray/assets/5288872/b51e1de8-40cc-460b-a164-2d82dae5ee6c)
+<img width="464" height="607" alt="image" src="https://github.com/user-attachments/assets/b0480a6f-44e1-426a-be81-8cabadaa1e70" />
 
-## Editing Dice
-To edit a button, just click it and the Dice Creator will load up with the button's data.
+Compact Mode keeps the tray's contents within a single row, while the normal mode separates the dice from the rest and also supports additional dice rows.
 
-## Deleting Dice
-To delete a button, just right-click it and it will be gone.
+The Preview is how the tray will look like once you save, and the Dice Pool is the list of all the available dice that aren't on the tray yet.
 
-## Creating your own dice
+You can edit a die by clicking it, while right-click removes it from the Preview or delete it from the module's settings.
+
+## Creating a Die
 Clicking the `+ Create Dice` button will open a new dialog:
 
-![image](https://github.com/mclemente/fvtt-dice-tray/assets/5288872/db4f3b35-c464-4d16-949b-806abc6344f3)
+<img width="463" height="699" alt="image" src="https://github.com/user-attachments/assets/99792e11-6940-4252-9022-44effaa55d7b" />
 
 > [!NOTE]  
-> You need to Save Changes. Doing any sort of change (like creating/editing a die or resetting to defaults) won't apply the changes otherwise.
+> Created Dice and any other changes are only applied after you Save Changes on the Dice Rows Configuration.
 
 ### Formula
 The actual dice's formula, like `d4` or `2d6`. It doesn't support additional modifiers (e.g. `d4+1`, `d6-1`).
@@ -28,9 +27,7 @@ You can also add a custom roll command by setting the formula as the command. Fo
 > Formulas are exclusive between the buttons, creating two buttons with the same formula will lead to one overwriting the other upon editing one of them.
 
 ### Row
-The row the button will be shown. On most games the dice tray will only have one dice row, but it can support as many as your screen can fit (please don't actually do this).
-
-Bear in mind this assumes 0 is the first row.
+The row the button will be displayed. On most games the dice tray will only have one dice row, but it can support as many as you want.
 
 ### Image
 An image (suggested formats are .png, .svg, and .webp).
@@ -38,23 +35,17 @@ An image (suggested formats are .png, .svg, and .webp).
 You can leave this field blank. If no image and no label is provided, the Formula will be used as if it were a label.
 
 ### Label
+The label of the button if no image is provided. If no image and no label is provided, the Formula will be shown instead.
+
 ![image](https://github.com/mclemente/fvtt-dice-tray/assets/5288872/2902a2ef-ee18-4917-972a-b5c991727913)
 
-The label of the button if no image is provided. If no image and no label is provided, the Formula will be used as if it were a label.
-
-Use case: tables where the dice have no image, users that prefer the dice names instead, etc.
-
 ### Tooltip
+A tooltip that is shown when hovering the mouse over the button, for dice with not-so-obvious formulas (e.g. Fate Dice's `4df`). If none is set, the Formula will be shown instead.
+
+
 ![image](https://github.com/mclemente/fvtt-dice-tray/assets/5288872/d9bc6635-cc74-4055-9315-076ff276a6b5)
 
-A tooltip that is shown when hovering the mouse over the button. If none is set, the Formula will be shown instead.
-
-Use case: Dice Formula that aren't as clear to users. For example, Foundry's Fate Dice (`4df`) and the Star Wars FFG's system dice (`dp`, `di`, `ds`).
-
 ### Color
-![image](https://github.com/mclemente/fvtt-dice-tray/assets/5288872/a8ddaa69-86d9-4344-9cdc-e85d9fbc2544)
-![image](https://github.com/mclemente/fvtt-dice-tray/assets/5288872/9690904c-580b-4f69-bb1a-35f9c72df6a6)
+The color used for the button, especially useful on games with repeated dice shapes. Default is #ffffff (white).
 
-The color used for the button. Default is #ffffff (white).
-
-Use case: any game where dice shapes are repeated, such as the [Star Wars FFG system's dice](https://github.com/mclemente/fvtt-dice-tray/assets/5288872/e8c1e1b1-2fa5-4075-926d-c9693bf22ac5).
+![image](https://github.com/mclemente/fvtt-dice-tray/assets/5288872/e8c1e1b1-2fa5-4075-926d-c9693bf22ac5)
