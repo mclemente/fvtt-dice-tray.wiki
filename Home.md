@@ -4,11 +4,18 @@ You can customize the tray by going into the Dice Row Configuration, located on 
 
 <img width="464" height="607" alt="image" src="https://github.com/user-attachments/assets/b0480a6f-44e1-426a-be81-8cabadaa1e70" />
 
-Compact Mode keeps the tray's contents within a single row, while the normal mode separates the dice from the rest and also supports additional dice rows.
+Compact Mode keeps the tray's contents within a single row, while the normal mode separates the dice from the rest and also supports additional dice rows. The suggested maximum number of dice per row is 7.
 
 The Preview is how the tray will look like once you save, and the Dice Pool is the list of all the available dice that aren't on the tray yet.
 
 You can edit a die by clicking it, while right-click removes it from the Preview or delete it from the module's settings.
+
+You can reposition dice among the Preview by dragging and dropping them with your mouse.
+
+## Creating Drawers
+A drawer is a die button that contains other die, and it shows up on the tray by brifly holding left-click over the corresponding button. In the image above, the d10 is a drawer containing the d100.
+
+You can create a drawer by dragging a die over another die (instead of repositioning it left or right). There is no limit to how many dice can be added to a drawer.
 
 ## Creating a Die
 Clicking the `+ Create Dice` button will open a new dialog:
